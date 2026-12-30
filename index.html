@@ -623,6 +623,13 @@ html[lang="ar"] .ph-lane>span{transform:none;letter-spacing:0;text-transform:non
   .phase{padding-inline-start:calc(32px + 18px)}
   .ph-lane{width:32px}
 }
+
+/* photo: enlarge on hover / focus so visitors can see the face clearly */
+.pool-photo{position:relative;z-index:4;transform-origin:top left;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s;cursor:zoom-in}
+[dir="rtl"] .pool-photo{transform-origin:top right}
+.pool-photo:hover,.pool-photo:focus-visible{transform:scale(2.4);border-color:var(--gold);box-shadow:0 18px 40px -12px rgba(0,0,0,.6);outline:none}
+@media (max-width:720px){.pool-photo:hover,.pool-photo:focus,.pool-photo:focus-visible{transform:scale(3.2)}}
+@media (prefers-reduced-motion:reduce){.pool-photo{transition:none}}
 </style>
 </head>
 <body>
@@ -670,7 +677,7 @@ html[lang="ar"] .ph-lane>span{transform:none;letter-spacing:0;text-transform:non
 <section class="hero" id="top">
   <div class="pool">
     <aside class="pool-head">
-      <div class="pool-photo"><img src="PIC.jpeg" width="1251" height="1289" alt="Mohammad Faisal Alabrash" fetchpriority="high"></div>
+      <div class="pool-photo" tabindex="0"><img src="PIC.jpeg" width="1251" height="1289" alt="Mohammad Faisal Alabrash" fetchpriority="high"></div>
       <div class="pool-name"><span class="en">Participant · Riyadh, Saudi Arabia</span><span class="ar">المشارك · الرياض، السعودية</span></div>
     </aside>
     <div class="pool-body">
