@@ -4,12 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Blog &amp; Insights | Mohammad Faisal Alabrash &mdash; ERP Consultant Riyadh</title>
-<meta name="description" content="Weekly insights on ERP implementation, data migration, Power BI, and digital transformation by Mohammad Faisal Alabrash &mdash; ERP Consultant in Riyadh, Saudi Arabia.">
+<meta name="description" content="Insights on ERP implementation, data migration, Power BI, and digital transformation by Mohammad Faisal Alabrash &mdash; ERP Consultant in Riyadh, Saudi Arabia.">
 <link rel="canonical" href="https://mohammadfaisalalabrash.github.io/Website/blog.html" />
-<link rel="icon" type="image/jpeg" href="PIC.jpeg" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="theme-color" content="#054239">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..800&family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -208,8 +209,46 @@ html[data-theme="light"] .post-excerpt{color:var(--muted)}
 html[data-theme="light"] .post-content p{color:var(--muted2)}
 html[data-theme="light"] .post-content .lead{color:var(--text)}
 html[data-theme="light"] .post-content li{color:var(--muted2)}
+
+/* ─── 2026 process-model identity (matches index.html) ─── */
+:root{
+  --bg:#054239;--bg2:#032E28;--bg3:#021F1B;--bg4:#0B6456;
+  --line:rgba(218,242,230,.14);--line2:rgba(218,242,230,.26);--line3:rgba(218,242,230,.42);
+  --text:#EEF8F2;--muted:#86B5A5;--muted2:#B6D9C7;
+  --gold:#DDBF55;--gold2:#EBD06A;--gold-dim:rgba(221,191,85,.13);--gold-border:rgba(221,191,85,.4);
+  --teal:#7CCBB0;--teal-dim:rgba(124,203,176,.12);--coral:#E58A6F;
+  --serif:"Archivo","Segoe UI",system-ui,sans-serif;--sans:"Archivo","Segoe UI",system-ui,sans-serif;
+}
+html[data-theme="light"]{
+  --bg:#EEF8F2;--bg2:#DCEFE4;--bg3:#CFE7DA;--bg4:#BFDCCB;
+  --line:rgba(5,66,57,.12);--line2:rgba(5,66,57,.22);--line3:rgba(5,66,57,.36);
+  --text:#05332D;--muted:#4E776D;--muted2:#2F5E55;
+  --gold:#8A6D0E;--gold2:#6F570A;--gold-dim:rgba(168,134,26,.12);--gold-border:rgba(138,109,14,.35);
+  --teal:#14705A;--teal-dim:rgba(20,112,90,.1);--coral:#9A4526;
+}
+body{cursor:auto;font-weight:400;background-image:radial-gradient(rgba(218,242,230,.08) 1.1px,transparent 1.3px);background-size:26px 26px}
+html[data-theme="light"] body{background-image:radial-gradient(rgba(5,66,57,.08) 1.1px,transparent 1.3px)}
+#cur,#cur-r{display:none!important}
+button,input,select,textarea{color:inherit}
+.hero-eyebrow,.blog-hero-stats,.update-badge{display:none!important}
+.blog-hero h1 em{color:inherit}
+.post-card.featured{display:flex;flex-direction:column}
+.post-card.featured .post-banner{min-height:0;padding:1.6rem 2rem 1rem}
+option{background:var(--bg2);color:var(--text)}
+.filter-btn,.tag,.badge,.post-tag,.stat-label,.filter-label{font-size:max(.72rem,11.5px)}
+.blog-hero h1,.modal h1,.post-card h2,.post-card h3{font-stretch:118%;font-weight:800;letter-spacing:-.015em}
+.blog-hero h1 em{font-style:normal}
+nav.scrolled{background:rgba(3,46,40,.9)}
+html[data-theme="light"] nav.scrolled,html[data-theme="light"] .filter-bar{background:rgba(238,248,242,.95)}
+.nav-logo{font-weight:800;font-stretch:112%;font-size:1rem}
+.nav-logo-mark{border-color:#DAF2E6;background:transparent;color:transparent;position:relative}
+.nav-logo-mark::after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+[dir="rtl"],[dir="rtl"] .lang-toggle{font-family:"Alexandria",var(--sans)}
+[dir="rtl"] :is(h1,h2,h3){letter-spacing:0;font-stretch:100%}
+::selection{background:#DDBF55;color:#1D1804}
+:focus-visible{outline:2px solid #DDBF55;outline-offset:3px}
 </style>
-<script>document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'dark')</script>
+<script>(function(){var h=document.documentElement;h.setAttribute('data-theme',localStorage.getItem('mf-theme')||'dark');})()</script>
 </head>
 <body>
 
@@ -232,7 +271,7 @@ html[data-theme="light"] .post-content li{color:var(--muted2)}
   <div>
     <div class="hero-eyebrow"><span id="eyebrow-txt">Thought Leadership</span></div>
     <h1 id="hero-title">Blog &amp; <em>Insights</em></h1>
-    <p id="hero-desc">Weekly perspectives on ERP implementation, data strategy, and digital transformation &mdash; drawn from hands-on experience in Saudi Arabia&rsquo;s real estate sector.</p>
+    <p id="hero-desc">Perspectives on ERP implementation, data strategy, and digital transformation &mdash; drawn from hands-on experience in Saudi Arabia&rsquo;s real estate sector.</p>
   </div>
   <div class="blog-hero-stats">
     <div class="bstat">
@@ -244,7 +283,7 @@ html[data-theme="light"] .post-content li{color:var(--muted2)}
       <span class="bstat-l" id="stat-updated-lbl">Updates</span>
     </div>
     <div class="bstat">
-      <span class="bstat-n">5+</span>
+      <span class="bstat-n">6</span>
       <span class="bstat-l" id="stat-exp-lbl">Years ERP</span>
     </div>
   </div>
@@ -614,7 +653,7 @@ const UI = {
   en: {
     back:'Back to Portfolio', eyebrow:'Thought Leadership',
     heroTitle:'Blog &amp; <em>Insights</em>',
-    heroDesc:'Weekly perspectives on ERP implementation, data strategy, and digital transformation &mdash; drawn from hands-on experience in Saudi Arabia&rsquo;s real estate sector.',
+    heroDesc:'Perspectives on ERP implementation, data strategy, and digital transformation &mdash; drawn from hands-on experience in Saudi Arabia&rsquo;s real estate sector.',
     articlesLbl:'Articles', updatedLbl:'Weekly Updates', expLbl:'Years ERP',
     filterLbl:'Filter:', all:'All Posts', p1:'ERP Platforms', p2:'ERP Strategy', p3:'Data Engineering', p4:'Business Intelligence',
     lastUpdated:'Last updated:',
@@ -628,7 +667,7 @@ const UI = {
   ar: {
     back:'العودة للمحفظة', eyebrow:'قيادة فكرية',
     heroTitle:'المدونة <em>والرؤى</em>',
-    heroDesc:'وجهات نظر أسبوعية حول تنفيذ ERP واستراتيجية البيانات والتحول الرقمي &mdash; مستقاة من خبرة ميدانية في قطاع العقارات بالمملكة.',
+    heroDesc:'وجهات نظر حول تنفيذ ERP واستراتيجية البيانات والتحول الرقمي &mdash; مستقاة من خبرة ميدانية في قطاع العقارات بالمملكة.',
     articlesLbl:'مقالات', updatedLbl:'تحديثات أسبوعية', expLbl:'سنوات ERP',
     filterLbl:'تصفية:', all:'كل المقالات', p1:'أنظمة ERP', p2:'استراتيجية ERP', p3:'هندسة البيانات', p4:'ذكاء الأعمال',
     lastUpdated:'آخر تحديث:',
@@ -643,6 +682,7 @@ const UI = {
 
 function toggleLang() {
   _lang = _lang === 'en' ? 'ar' : 'en';
+  localStorage.setItem('mf-lang', _lang);
   const isAr = _lang === 'ar';
   document.documentElement.setAttribute('lang', _lang);
   document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
@@ -777,7 +817,7 @@ function initTheme() {
 function toggleTheme() {
   const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', next);
-  localStorage.setItem('theme', next);
+  localStorage.setItem('mf-theme', next);
   updateThemeBtn(next);
 }
 function updateThemeBtn(theme) {
@@ -818,6 +858,8 @@ window.addEventListener('DOMContentLoaded', () => {
   document.getElementById('yr').textContent = new Date().getFullYear();
   applyUI();
   renderPosts('all');
+  const wantAr=(new URLSearchParams(location.search).get('lang')||localStorage.getItem('mf-lang'))==='ar';
+  if(wantAr&&_lang!=='ar')toggleLang();
   // Deep-link: ?post=slug opens the article directly
   const slug = new URLSearchParams(location.search).get('post');
   if (slug) openPost(slug);
